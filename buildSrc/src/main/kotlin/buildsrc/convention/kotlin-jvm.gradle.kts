@@ -26,6 +26,7 @@ kotlin {
     explicitApi()
     jvmToolchain {
         languageVersion.set(JavaLanguageVersion.of("8"))
+        vendor.set(JvmVendorSpec.AZUL)
     }
 }
 
