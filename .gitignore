@@ -33,5 +33,6 @@ build/
 /classes/
 /gradle.properties-e
 /gradle.propertiesr
+local.properties
 
 qodana/

@@ -54,6 +54,20 @@ Currently available:
 
 ---
 
+## Development
+### Setup
+The project uses the **Gradle Wrapper** and **Daemon JVM** management to ensure a consistent build environment across all platforms. You don't need to manually install Java to build the project; the wrapper will automatically download the correct version (Java 21) if it's missing.
+
+To build the project and run tests:
+```bash
+./gradlew build
+```
+
+To update the Daemon JVM version (for maintainers):
+```bash
+./gradlew updateDaemonJvm --jvm-version=21
+```
+
 ## Quick Start
 ### Read the Docs
 You'll always find the latest documentation, release notes and examples regarding official releases at **[https://docs.skrape.it](https://docs.skrape.it)**.
