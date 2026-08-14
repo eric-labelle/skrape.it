@@ -1,5 +1,5 @@
 plugins {
-    buildsrc.convention.`kotlin-jvm`
-    buildsrc.convention.`publish-jvm`
-    buildsrc.convention.kover
+    id("skrape.convention.kotlin-jvm")
+    id("skrape.convention.publish-jvm")
+    id("skrape.convention.kover")
 }

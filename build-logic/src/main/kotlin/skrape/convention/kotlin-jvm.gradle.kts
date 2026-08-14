@@ -1,4 +1,4 @@
-package buildsrc.convention
+package skrape.convention
 
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.dsl.KotlinVersion
@@ -9,8 +9,8 @@ plugins {
     kotlin("jvm")
     id("org.jetbrains.dokka")
 
-    id("buildsrc.convention.base")
-    id("buildsrc.convention.detekt")
+    id("skrape.convention.base")
+    id("skrape.convention.detekt")
 }
 
 dependencies {

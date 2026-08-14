@@ -1,4 +1,4 @@
-package buildsrc.convention
+package skrape.convention
 
 plugins {
     base

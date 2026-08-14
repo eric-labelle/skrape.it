@@ -1,4 +1,24 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+        maven("https://oss.sonatype.org/content/repositories/snapshots/") {
+            mavenContent { snapshotsOnly() }
+        }
+    }
+}
+
 rootProject.name = "skrapeit"
+
+includeBuild("build-logic")
 
 include(
     ":assertions",
@@ -18,15 +38,8 @@ include(
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
-apply(from = "./buildSrc/repositories.settings.gradle.kts")
-
-@Suppress("UnstableApiUsage") // Central declaration of repositories is an incubating feature
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
-}
-
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version ("1.0.0")
 }
 
-// Gradle Plugin versions are defined in ./buildSrc/build.gradle.kts
+// Gradle Plugin versions are defined in ./build-logic/build.gradle.kts

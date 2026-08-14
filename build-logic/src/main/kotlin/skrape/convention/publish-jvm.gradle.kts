@@ -1,6 +1,6 @@
-package buildsrc.convention
+package skrape.convention
 
-import buildsrc.config.createSkrapeItPom
+import skrape.config.createSkrapeItPom
 
 plugins {
     `maven-publish`

@@ -1,9 +1,9 @@
 plugins {
-    buildsrc.convention.base
-    buildsrc.convention.kover
-    buildsrc.convention.`kotlin-jvm`
-    buildsrc.convention.`publish-jvm`
-    id("io.github.gradle-nexus.publish-plugin")
+    id("skrape.convention.base")
+    id("skrape.convention.kover")
+    id("skrape.convention.kotlin-jvm")
+    id("skrape.convention.publish-jvm")
+    id("skrape.convention.root")
 }
 
 @Suppress("PropertyName")

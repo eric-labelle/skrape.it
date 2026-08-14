@@ -1,5 +1,5 @@
 plugins {
-    buildsrc.convention.`kotlin-jvm`
+    id("skrape.convention.kotlin-jvm")
 }
 
 dependencies {
