@@ -3,7 +3,7 @@ plugins {
 }
 
 dependencies {
-    testImplementation(Deps.jetbrainsAnnotations)
+    testImplementation(libs.jetbrains.annotations)
     testImplementation(projects.testUtils)
     testImplementation(projects.htmlParser)
     testImplementation(projects.assertions)

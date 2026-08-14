@@ -13,7 +13,7 @@ java {
 dependencies {
     implementation(projects.dsl)
     api(projects.fetcher.baseFetcher)
-    api(Deps.jsoup)
+    api(libs.jsoup)
 
     "jsExecutionImplementation"(projects.fetcher.browserFetcher)
 

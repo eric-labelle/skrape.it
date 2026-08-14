@@ -6,10 +6,10 @@ plugins {
 dependencies {
     compileOnly(projects.htmlParser)
 
-    api(Deps.wireMock)
+    api(libs.wiremock)
 
-    implementation(Deps.TestContainers.testContainers)
-    implementation(Deps.TestContainers.jUnit)
+    implementation(libs.testcontainers)
+    implementation(libs.testcontainers.junit)
 
-    testImplementation(Deps.restAssured)
+    testImplementation(libs.rest.assured.kotlin)
 }

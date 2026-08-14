@@ -1,6 +1,5 @@
 package buildsrc.convention
 
-import Deps
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.dsl.KotlinVersion
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
@@ -15,11 +14,7 @@ plugins {
 }
 
 dependencies {
-    testImplementation(Deps.jUnit)
-    testRuntimeOnly(Deps.jUnitPlatformLauncher)
-    testImplementation(Deps.strikt)
-    testImplementation(Deps.Mockk.mockk)
-    testImplementation(Deps.Mockk.dslJvm)
+    testImplementation("org.junit.jupiter:junit-jupiter:5.8.2")
 }
 
 kotlin {

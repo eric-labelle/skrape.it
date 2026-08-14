@@ -6,11 +6,11 @@ plugins {
 
 dependencies {
     api(projects.fetcher.baseFetcher)
-    api(Deps.htmlUnit) {
+    api(libs.htmlunit) {
         exclude("org.eclipse.jetty.websocket") // avoid android crash; see #93
     }
-    api(Deps.logback)
-    api(Deps.log4jOverSlf4j)
+    api(libs.logback.classic)
+    api(libs.log4j.over.slf4j)
 
     testImplementation(projects.testUtils)
 }
